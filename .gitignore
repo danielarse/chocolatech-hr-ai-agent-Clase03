@@ -1,0 +1,30 @@
+# Variables de entorno
+.env
+
+# Logs
+*.log
+logs/
+
+# Dependencias
+node_modules/
+
+# Archivos sistema
+.DS_Store
+Thumbs.db
+
+# Configuración local n8n
+.n8n/
+
+# Archivos temporales
+tmp/
+temp/
+
+# VS Code
+.vscode/
+
+# Railway
+.railway/
+
+# Archivos compilados
+dist/
+build/
