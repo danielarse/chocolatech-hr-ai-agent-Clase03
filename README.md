@@ -136,11 +136,13 @@ La arquitectura separa:
 
 ## 🔄 Workflow n8n
 
-Agregar captura en:
+![Workflow n8n](screenshots/hr-ai-agent-workflow.png)
 
-```text
-screenshots/workflow-n8n.png
-```
+---
+
+## 💬 Interacción en Telegram
+
+![Interacción Telegram](screenshots/Interaccion-Telegram.png)
 
 ---
 
